@@ -414,12 +414,7 @@
   - [Entitlement object](https://apidocs.chargebee.com/docs/api/entitlements/entitlement-object.md)
   - [Manage entitlements for a feature](https://apidocs.chargebee.com/docs/api/entitlements/upsert-or-remove-entitlements-for-a-feature.md)
   - [List entitlements](https://apidocs.chargebee.com/docs/api/entitlements/list-all-entitlements.md)
-- Item entitlements
-  - [Item entitlement object](https://apidocs.chargebee.com/docs/api/item_entitlements/item-entitlement-object.md)
-  - [Upsert or remove item entitlements for a feature](https://apidocs.chargebee.com/docs/api/item_entitlements/upsert-or-remove-item-entitlements-for-a-feature.md)
-  - [List item entitlements for an item](https://apidocs.chargebee.com/docs/api/item_entitlements/list-item-entitlements-for-an-item.md)
-  - [Upsert or remove item entitlements for an item](https://apidocs.chargebee.com/docs/api/item_entitlements/upsert-or-remove-item-entitlements-for-an-item.md)
-  - [List item entitlements for a feature](https://apidocs.chargebee.com/docs/api/item_entitlements/list-item-entitlements-for-a-feature.md)
+- Item entitlements: **deprecated** and no longer maintained. Do not use it for new integrations; use the Entitlements API above to attach feature values to plans, addons and charges. See [Item entitlements](https://apidocs.chargebee.com/docs/api/item_entitlements.md) only to migrate an existing integration.
 - Customer entitlements
   - [Customer entitlement object](https://apidocs.chargebee.com/docs/api/customer_entitlements/customer-entitlement-object.md)
   - [List customer entitlements](https://apidocs.chargebee.com/docs/api/customer_entitlements/list-customer-entitlements.md)
